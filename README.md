@@ -35,7 +35,7 @@ Adını Osmanlı'nın yetenekli öğrencileri yetiştiren saray okulundan alıyo
 
 <br>
 
-| | |
+| Özellik | Ne işe yarar |
 |:--|:--|
 | 🗺️ **Kazanım haritası** | Testi geçtikçe yol açılır, ustalaşınca bayrak altına döner. |
 | 📓 **Defter gibi notlar** | Renkli, çizimli, adım adım. "Neden?" sorusunu da cevaplar. |
@@ -62,14 +62,21 @@ Planı sohbet robotu yazmaz; açık kurallar ve öğrencinin kendi sonuçları k
 
 <br clear="right">
 
+<div align="center">
+
+<img src="gorseller/zaanosa-sor.webp" width="32%" alt="Zaanos'a sor">
+<img src="gorseller/acik-koyu-tema.webp" width="32%" alt="Açık ve koyu tema">
+
+</div>
+
+<br>
+
 ## 👩‍🏫 Hocanın gözünden
 
 <div align="center">
 
-<img src="gorseller/hoca-bugun.webp" width="24%" alt="Hocanın bugünkü dersleri">
-<img src="gorseller/hoca-ekstreler.webp" width="24%" alt="Veliye ay sonu özeti">
-<img src="gorseller/zaanosa-sor.webp" width="24%" alt="Zaanos'a sor">
-<img src="gorseller/acik-koyu-tema.webp" width="24%" alt="Açık ve koyu tema">
+<img src="gorseller/hoca-bugun.webp" width="32%" alt="Hocanın bugünkü dersleri">
+<img src="gorseller/hoca-ekstreler.webp" width="32%" alt="Veliye ay sonu özeti">
 
 </div>
 
@@ -83,19 +90,9 @@ Paket, kalan ders ve bekleyen ödeme kendiliğinden hesaplanır. Ödev, kazanım
 
 ## ⚙️ Kaputun altında
 
-```mermaid
-flowchart LR
-    A["📱 Flutter<br/>Android"] <-->|REST API| B["🧠 Laravel 13"]
-    B <--> C[("🗄️ MySQL 8")]
-    B <--> D["🪶 Zaanos<br/>plan motoru"]
-    E["🌙 Python<br/>her gece eğitilir"] -->|"net ve konu tahmini"| D
+<img src="gorseller/mimari.svg" width="100%" alt="Flutter uygulaması Laravel sunucusuyla konuşur; sunucu MySQL ve Zaanos plan motorunu kullanır, Python modeli her gece tahmin üretir">
 
-    style A fill:#1F3A8F,stroke:#12305B,color:#fff
-    style B fill:#12305B,stroke:#12305B,color:#fff
-    style C fill:#E2E9FB,stroke:#1F3A8F,color:#12305B
-    style D fill:#3DBDB0,stroke:#12305B,color:#12305B
-    style E fill:#FFC107,stroke:#12305B,color:#12305B
-```
+<br>
 
 <div align="center">
 
