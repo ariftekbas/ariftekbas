@@ -42,7 +42,7 @@ Zaanos, öğrencinin çalışma koçu. En çok net kaybettiren derse yer açar, 
 
 ## ⚙️ Kaputun altında
 
-<img src="gorseller/mimari.svg" alt="Flutter uygulaması Laravel sunucusuyla konuşur; sunucu MySQL ve Zaanos plan motorunu kullanır, Python her gece tahmin üretir" width="100%">
+<img src="gorseller/mimari-canli.svg" alt="Flutter uygulaması Laravel sunucusuyla konuşur; sunucu MySQL ve Zaanos plan motorunu kullanır, Python her gece tahmin üretir" width="100%">
 
 <div align="center">
 
